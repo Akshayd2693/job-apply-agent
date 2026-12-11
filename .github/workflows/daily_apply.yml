@@ -32,8 +32,12 @@ jobs:
           ENV_FILE: ${{ secrets.ENV_FILE }}
           BROWSER_STORAGE_STATE: ${{ secrets.BROWSER_STORAGE_STATE }}
         run: |
-          echo "$ENV_FILE" > .env
-          echo "$BROWSER_STORAGE_STATE" | base64 -d > storage_state.json
+          printf '%s\n' "$ENV_FILE" > .env
+          printf '%s' "$BROWSER_STORAGE_STATE" | tr -d '\r\n ' | base64 -d > storage_state.json
+          if [ ! -s storage_state.json ]; then
+            echo "ERROR: storage_state.json empty hai! GitHub Secret BROWSER_STORAGE_STATE check karein."
+            exit 1
+          fi
 
       - name: Run Job Apply Agent
         run: |
