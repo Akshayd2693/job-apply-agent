@@ -27,26 +27,14 @@ jobs:
           playwright install chromium
           playwright install-deps chromium
 
-      - name: Restore Browser Session
+      - name: Restore .env and Browser Session
         env:
+          ENV_FILE: ${{ secrets.ENV_FILE }}
           BROWSER_STORAGE_STATE: ${{ secrets.BROWSER_STORAGE_STATE }}
         run: |
+          echo "$ENV_FILE" > .env
           echo "$BROWSER_STORAGE_STATE" | base64 -d > storage_state.json
 
       - name: Run Job Apply Agent
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MONGO_URI: ${{ secrets.MONGO_URI }}
-          MONGO_DB_NAME: ${{ secrets.MONGO_DB_NAME }}
-          NAUKRI_SEARCH_URL: ${{ secrets.NAUKRI_SEARCH_URL }}
-          LINKEDIN_SEARCH_URL: ${{ secrets.LINKEDIN_SEARCH_URL }}
-          NAUKRI_DAILY_LIMIT: ${{ secrets.NAUKRI_DAILY_LIMIT }}
-          LINKEDIN_DAILY_LIMIT: ${{ secrets.LINKEDIN_DAILY_LIMIT }}
-          MIN_MATCH_SCORE: ${{ secrets.MIN_MATCH_SCORE }}
-          EMAIL_SENDER: ${{ secrets.EMAIL_SENDER }}
-          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
-          EMAIL_RECEIVER: ${{ secrets.EMAIL_RECEIVER }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           xvfb-run --auto-servernum --server-args="-screen 0 1366x768x24" python main.py
