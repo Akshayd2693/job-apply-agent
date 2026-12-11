@@ -1,0 +1,9 @@
+@'
+venv/
+.env
+storage_state.json
+session_base64.txt
+browser_data/
+logs/
+__pycache__/
+'@ | Set-Content -Path ".gitignore" -Encoding UTF8

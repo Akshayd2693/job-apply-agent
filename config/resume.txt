@@ -1,0 +1,125 @@
+AKSHAY DANDEKAR
+Cloud & Kubernetes Technical Support Engineer | GitOps, CI/CD & L3 Escalation Specialist
+Nagpur, Maharashtra (Remote – APAC/AMER / Oceania Shifts)  |  +91 8329777973  |  akshayd2693@gmail.com
+LinkedIn: linkedin.com/in/akshay-dandekar-89211411  |  GitHub: https://github.com/Akshayd2693
+EXECUTIVE SUMMARY
+Customer-focused Technical Support Engineer and L3 Escalation Specialist with 8+ years of
+experience supporting enterprise cloud platforms, containerized workloads, and SaaS infrastructure
+across global APAC and EMEA shifts. Combines a B.Tech in Computer Science Engineering with an
+MBA in Business Analytics & Marketing to pair deep systems-level root-cause analysis (RCA) with
+clear customer and open-source community communication. Proven track record of maintaining
+95%+ CSAT and 91% FCR while troubleshooting Kubernetes and CI/CD delivery pipelines, authoring
+customer-facing technical documentation and support playbooks, and partnering with engineering
+teams to resolve complex product defects.
+Cloud Native, GitOps & Automation Differentiator: Hands-on proficiency in Kubernetes (K8s),
+Argo CD, GitOps declarative delivery, Docker, Linux administration, Python, and AWS (EC2, EKS,
+IAM, S3). Experienced in building automated diagnostic workflows, troubleshooting pod/cluster
+health and sync states, and maintaining production cloud deployments.
+TECHNICAL, CLOUD NATIVE & SUPPORT CORE COMPETENCIES
+Domain Capabilities, Technologies & Tools
+Kubernetes, GitOps &
+Containers
+Kubernetes (Cluster Administration, Pod/Node Diagnostics, RBAC,
+ConfigMaps/Secrets, Ingress), Argo CD (Application Sync, Declarative
+GitOps Workflows, Drift Detection & Rollbacks), Helm, YAML, Docker &
+Containerization
+Cloud, OS & CI/CD
+Infrastructure
+AWS (EC2, EKS, IAM, S3, VPC), Linux System Administration (CLI, Shell
+Scripting, Server Hardening, Networking), CI/CD Pipelines (GitHub Actions,
+Render), Git/GitHub, DNS, SSL/TLS, Reverse Proxy (Nginx) & Production
+Hosting
+APIs, Scripting & Data
+Diagnostics
+Python Scripting & Automation, REST APIs (Integration & Troubleshooting),
+JSON, SQL Querying & Data Validation, cURL, Postman, MongoDB,
+Networking & Protocols (HTTP/HTTPS, DNS, TLS/SSL, TCP/IP)
+Enterprise
+Troubleshooting & RCA
+Deep-Dive Root-Cause Analysis (RCA), Log Inspection (kubectl logs,
+Events, System Logs), Issue Replication, Defect Reproduction & Validation,
+High-Priority & Aging Case Ownership, Critical Escalation Management
+Documentation, Tooling &
+Operations
+Customer-Facing Technical Documentation, Support Playbooks & SOPs, KB
+Automation, Jira (Defect & Enhancement Prioritization), Confluence,
+Zendesk, Salesforce, GitHub Issues, SLA/KPI Management, L2 Specialist
+Mentoring
+
+PROFESSIONAL EXPERIENCE
+INDEPENDENT CLOUD, WEB & DEVOPS
+CONSULTANT | Freelance & Client Services
+Jun 2025 – Present | Nagpur / Remote (APAC Hours)
+Architected, deployed, and maintained production web applications and cloud environments for
+business clients (including Amarion and Sunshine Infra Pvt Ltd), owning end-to-end delivery from
+requirement gathering to live uptime troubleshooting.
+Implemented containerized deployments and Git-driven continuous delivery workflows using
+Docker, GitHub Actions, Render, and MongoDB, managing custom DNS routing, SSL/TLS
+security, and reverse proxy configurations.
+Built and maintained hands-on Kubernetes and GitOps lab environments on AWS (EC2/EKS) and
+Linux, configuring Argo CD for declarative application deployment, automated drift detection, and
+multi-stage rollbacks.
+Troubleshot Kubernetes cluster and workload anomalies—including 
+CrashLoopBackOff ,
+ImagePullBackOff , RBAC permission errors, networking/DNS failures, and Argo CD out-of-sync
+states—via CLI diagnostics and log analysis.
+ENPHASE ENERGY | Technical Support Engineer (L2/L3
+Escalations)
+Nov 2022 – Jun 2025 | Bengaluru
+Served as a primary technical escalation point for complex, high-priority enterprise cloud and
+SaaS-integrated customer environments across APAC and EMEA shifts in a strict SLA-driven
+setting, achieving 95%+ CSAT and 91% FCR.
+Executed deep-dive root-cause analysis (RCA) through structured log inspection, environment
+replication, API payload debugging, and data configuration diagnostics to isolate platform defects
+from customer integration issues.
+Partnered daily with software engineering teams via Jira and Confluence to reproduce bugs,
+prioritize product defects and enhancements, validate engineering fixes, and drive permanent
+resolutions.
+Authored standardized support playbooks, SOPs, customer-facing technical documentation, and
+knowledge-base addendums, closing documentation gaps and reducing repeat ticket volume
+across support tiers.
+Proactively identified recurring support patterns using trend analytics to build scalable
+troubleshooting guides and improve overall customer experience.
+
+Nov 2021 – Nov 2022 | Hyderabad
+RIZONA SOFTWARE PVT LTD | Operations Team Lead &
+Senior Escalation Point
+Acted as the senior escalation authority for critical technical and production blockers, coordinating
+directly with internal engineering and product stakeholders to deliver timely resolutions.
+Mentored and upskilled a team of 15–20 support engineers on structured troubleshooting, root
+cause isolation, SLA prioritization, and clear technical communication.
+Analyzed support ticket trends and backlog metrics to iterate on support workflows and internal
+playbooks, increasing overall team productivity by 20%.
+Owned technical onboarding and training modules to build sustainable troubleshooting capability
+across the support organization.
+VODAFONE INTELLIGENT SOLUTIONS (VOIS) | Senior
+Executive Technical Support Specialist
+Nov 2018 – Nov 2021 | Ahmedabad
+Delivered SLA-driven enterprise technical support across global regions, owning complex
+incidents from initial triage and diagnostic isolation through resolution and post-incident
+documentation.
+Troubleshot multi-layered connectivity, DNS/networking, Linux/Windows system, and application
+level issues using structured diagnostic methodologies.
+Maintained clear, empathetic communication with enterprise stakeholders during critical
+escalations to protect production service continuity.
+TTEC – AIRBNB PROCESS | CSR / Fraud & Risk Analyst
+May 2017 – Nov 2018 | Ahmedabad
+Investigated complex platform and transaction anomalies using structured analytical workflows,
+earning the Trust Guardian Award for excellence in case handling and customer outcomes.
+CLOUD NATIVE, GITOPS & TECHNICAL DOCUMENTATION PROJECTS
+Kubernetes & GitOps Continuous Delivery Lab (Argo CD): Deployed a Kubernetes cluster on
+AWS/Linux and configured Argo CD to manage declarative YAML/Helm manifests from GitHub
+(
+github.com/Akshayd2693). Simulated and documented RCA runbooks for sync failures, RBAC
+misconfigurations, health-check degradations, and automated rollbacks.
+Customer-Facing Technical Documentation & Playbook Automation: Leveraged Python and
+LLM workflows to convert raw engineering logs, RCA findings, and defect resolutions into
+structured customer-facing documentation, troubleshooting playbooks, and searchable KB articles.
+REST API & Diagnostic Triage Automation: Built Python scripts integrating REST APIs and
+JSON payloads to automate log summarization, repetitive diagnostic checks, and support pattern
+identification.
+EDUCATION & CREDENTIALS
+B.Tech in Computer Science Engineering  |  MBA in Business Analytics & Marketing
+Core Proficiencies: Kubernetes (K8s), Argo CD, GitOps, Docker, AWS (EC2, EKS, IAM, S3),
+Linux Administration, CI/CD, Python, REST APIs, YAML/Helm, ITIL Incident & Problem
+Management, Technical Documentation
