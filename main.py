@@ -1,4 +1,4 @@
-import os
+﻿import os
 import argparse
 import logging
 from datetime import datetime
@@ -69,14 +69,13 @@ def print_daily_summary(db: JobDB):
 
 def main():
     parser = argparse.ArgumentParser(description="LinkedIn + Naukri Auto Apply Agent")
-    parser.add_argument("--login", action="store_true", help="Browser kholein manual login ke liye")
+    parser.add_argument("--login", action="store_true", help="Browser kholein manual login & session save ke liye")
     parser.add_argument("--summary", action="store_true", help="Bina bot chalaye aaj ki summary dekhein")
     parser.add_argument("--test-notify", "--test-email", dest="test_notify", action="store_true", help="Email + Telegram notification test karein")
     parser.add_argument("--no-notify", "--no-email", dest="no_notify", action="store_true", help="Run ke baad Email/Telegram mat bhejein")
     parser.add_argument("--platform", choices=["naukri", "linkedin", "all"], default="all")
     args = parser.parse_args()
 
-    # 1. Quick utility modes (bina browser khole)
     if args.summary or args.test_notify:
         db = JobDB()
         try:
@@ -87,9 +86,9 @@ def main():
             db.close()
         return
 
-    # 2. Main browser automation run
     browser = BrowserManager()
     db = None
+    interrupted = False
 
     try:
         page = browser.start()
@@ -100,13 +99,13 @@ def main():
             page2 = browser.context.new_page()
             page2.goto("https://www.naukri.com/nlogin/login")
             input("\nDono mein login complete karne ke baad yahan ENTER dabayein...")
-            logger.info("Login session save ho gaya hai!")
+            if browser.save_session():
+                logger.info("Fresh storage_state.json + session_base64.txt dono save ho gaye!")
             return
 
         db = JobDB()
         ai = AIBrain()
 
-        # Naukri Run (isolated try/except taaki error aane par LinkedIn na ruke)
         if args.platform in ("naukri", "all"):
             naukri_urls = parse_urls("NAUKRI_SEARCH_URL")
             naukri_limit = int(os.getenv("NAUKRI_DAILY_LIMIT", 25))
@@ -118,7 +117,6 @@ def main():
             else:
                 logger.warning("[Naukri] NAUKRI_SEARCH_URL .env mein empty hai.")
 
-        # LinkedIn Run
         if args.platform in ("linkedin", "all"):
             linkedin_urls = parse_urls("LINKEDIN_SEARCH_URL")
             linkedin_limit = int(os.getenv("LINKEDIN_DAILY_LIMIT", 15))
@@ -131,14 +129,15 @@ def main():
                 logger.warning("[LinkedIn] LINKEDIN_SEARCH_URL .env mein empty hai.")
 
     except KeyboardInterrupt:
+        interrupted = True
         logger.warning("User ne script manually stop kar di (Ctrl+C).")
     except Exception as e:
         logger.error(f"Fatal error: {e}")
     finally:
-        browser.close()
+        browser.close(interrupted=interrupted)
         if db:
             print_daily_summary(db)
-            if not args.no_notify:
+            if not args.no_notify and not interrupted:
                 send_all_notifications(db)
             db.close()
         logger.info("Agent run complete.")
